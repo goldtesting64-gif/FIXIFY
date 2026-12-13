@@ -1,0 +1,8 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+This project bundles open-source components including Tricky Store OSS
+(beakthoven/TrickyStoreOSS) and PlayIntegrityFork-style Zygisk hooks,
+licensed under the terms of the GNU General Public License v3.0.
+
+See <https://www.gnu.org/licenses/gpl-3.0.txt> for the full license text.
